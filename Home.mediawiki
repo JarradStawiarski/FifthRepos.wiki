@@ -1,4 +1,4 @@
-## Welcome to the FifthRepos wiki m'fers!
+== Welcome to the FifthRepos wiki m'fers! ==
 
 * The fifthrepose is a repository set up by lecturer to demonstrate the use of Git and GitHub to students. We use this to illustrate the git branch and get merge processes.
 
