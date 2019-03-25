@@ -1,0 +1,6 @@
+== Members: ==
+
+{|
+|'''Collaborators'''||'''Anthony Konivets'''||'''Jarrad Stawiarski'''||-
+|'''Responsibilities'''||Develop '''feat_cheque1'''||Develop '''feat_investment1'''||-
+|Merge code to master||Merge code to master after student1 has done the merging||-
